@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "providers": [
+    {
+      "id": "orion",
+      "name": "Orion",
+      "badge": "MULTI-AUDIO",
+      "description": "Low-latency regional & original audio streams",
+      "enabled": true,
+      "priority": 15,
+      "supportsMovies": true,
+      "supportsTv": true,
+      "supportsAnime": true,
+      "servers": [
+        {
+          "id": "orion_hindi",
+          "providerId": "orion",
+          "name": "Orion Hindi",
+          "languageCode": "hi",
+          "languageLabel": "Hindi",
+          "qualityLabel": "1080p",
+          "speedTag": "Fast",
+          "movieUrlTemplate": "https://www.vidking.net/embed/movie/{tmdbId}?autoPlay=true&lang=hi",
+          "tvUrlTemplate": "https://www.vidking.net/embed/tv/{tmdbId}/{season}/{episode}?autoPlay=true&lang=hi",
+          "animeUrlTemplate": "https://www.vidking.net/embed/tv/{tmdbId}/{season}/{episode}?autoPlay=true&lang=hi",
+          "enabled": true,
+          "priority": 15,
+          "isDefaultFallback": false
+        },
+        {
+          "id": "orion_original",
+          "providerId": "orion",
+          "name": "Orion Original",
+          "languageCode": "multi",
+          "languageLabel": "Original",
+          "qualityLabel": "1080p",
+          "speedTag": "Turbo",
+          "movieUrlTemplate": "https://www.vidking.net/embed/movie/{tmdbId}?autoPlay=true",
+          "tvUrlTemplate": "https://www.vidking.net/embed/tv/{tmdbId}/{season}/{episode}?autoPlay=true",
+          "animeUrlTemplate": "https://www.vidking.net/embed/tv/{tmdbId}/{season}/{episode}?autoPlay=true",
+          "enabled": true,
+          "priority": 18,
+          "isDefaultFallback": true
+        }
+      ]
+    },
+    {
+      "id": "autoembed_co",
+      "name": "AutoEmbed",
+      "badge": "MULTI-AUDIO",
+      "description": "Multi-server Hindi & global HD streams",
+      "enabled": true,
+      "priority": 20,
+      "supportsMovies": true,
+      "supportsTv": true,
+      "supportsAnime": true,
+      "servers": [
+        {
+          "id": "autoembed_co_multi",
+          "providerId": "autoembed_co",
+          "name": "AutoEmbed Multi",
+          "languageCode": "multi",
+          "languageLabel": "Multi Audio",
+          "qualityLabel": "1080p",
+          "speedTag": "Fast",
+          "movieUrlTemplate": "https://autoembed.co/movie/tmdb/{tmdbId}",
+          "tvUrlTemplate": "https://autoembed.co/tv/tmdb/{tmdbId}/{season}/{episode}",
+          "animeUrlTemplate": "https://autoembed.co/tv/tmdb/{tmdbId}/{season}/{episode}",
+          "enabled": true,
+          "priority": 20,
+          "isDefaultFallback": true
+        }
+      ]
+    },
+    {
+      "id": "multiembed",
+      "name": "MultiEmbed",
+      "badge": "MULTI-AUDIO",
+      "description": "Multi-source HD player",
+      "enabled": true,
+      "priority": 22,
+      "supportsMovies": true,
+      "supportsTv": true,
+      "supportsAnime": true,
+      "servers": [
+        {
+          "id": "multiembed_multi",
+          "providerId": "multiembed",
+          "name": "MultiEmbed Multi",
+          "languageCode": "multi",
+          "languageLabel": "Multi Audio",
+          "qualityLabel": "1080p",
+          "speedTag": "Fast",
+          "movieUrlTemplate": "https://multiembed.mov/directstream.php?video_id={tmdbId}&tmdb=1",
+          "tvUrlTemplate": "https://multiembed.mov/directstream.php?video_id={tmdbId}&tmdb=1&s={season}&e={episode}",
+          "animeUrlTemplate": "https://multiembed.mov/directstream.php?video_id={tmdbId}&tmdb=1&s={season}&e={episode}",
+          "enabled": true,
+          "priority": 22,
+          "isDefaultFallback": true
+        }
+      ]
+    },
+    {
+      "id": "twoembed",
+      "name": "2Embed",
+      "badge": "MULTI-AUDIO",
+      "description": "HD multi-language streams",
+      "enabled": true,
+      "priority": 24,
+      "supportsMovies": true,
+      "supportsTv": true,
+      "supportsAnime": true,
+      "servers": [
+        {
+          "id": "twoembed_multi",
+          "providerId": "twoembed",
+          "name": "2Embed Multi",
+          "languageCode": "multi",
+          "languageLabel": "Multi Audio",
+          "qualityLabel": "1080p",
+          "speedTag": "Fast",
+          "movieUrlTemplate": "https://www.2embed.cc/embed/{tmdbId}",
+          "tvUrlTemplate": "https://www.2embed.cc/embedtv/{tmdbId}&s={season}&e={episode}",
+          "animeUrlTemplate": "https://www.2embed.cc/embedtv/{tmdbId}&s={season}&e={episode}",
+          "enabled": true,
+          "priority": 24,
+          "isDefaultFallback": true
+        }
+      ]
+    },
+    {
+      "id": "vidora",
+      "name": "Vidora",
+      "badge": "MULTI-AUDIO",
+      "description": "Direct adaptive HD player",
+      "enabled": true,
+      "priority": 26,
+      "supportsMovies": true,
+      "supportsTv": true,
+      "supportsAnime": true,
+      "servers": [
+        {
+          "id": "vidora_multi",
+          "providerId": "vidora",
+          "name": "Vidora Multi",
+          "languageCode": "multi",
+          "languageLabel": "Multi Audio",
+          "qualityLabel": "1080p",
+          "speedTag": "Fast",
+          "movieUrlTemplate": "https://vidora.su/movie/{tmdbId}?autoplay=true",
+          "tvUrlTemplate": "https://vidora.su/tv/{tmdbId}/{season}/{episode}?autoplay=true",
+          "animeUrlTemplate": "https://vidora.su/tv/{tmdbId}/{season}/{episode}?autoplay=true",
+          "enabled": true,
+          "priority": 26,
+          "isDefaultFallback": true
+        }
+      ]
+    },
+    {
+      "id": "vidsrc_to",
+      "name": "VidSrc TO",
+      "badge": "MULTI-AUDIO",
+      "description": "Reliable HD movie & TV streams",
+      "enabled": true,
+      "priority": 28,
+      "supportsMovies": true,
+      "supportsTv": true,
+      "supportsAnime": true,
+      "servers": [
+        {
+          "id": "vidsrc_to_multi",
+          "providerId": "vidsrc_to",
+          "name": "VidSrc TO Multi",
+          "languageCode": "multi",
+          "languageLabel": "Multi Audio",
+          "qualityLabel": "1080p",
+          "speedTag": "Fast",
+          "movieUrlTemplate": "https://vidsrc.to/embed/movie/{tmdbId}",
+          "tvUrlTemplate": "https://vidsrc.to/embed/tv/{tmdbId}/{season}/{episode}",
+          "animeUrlTemplate": "https://vidsrc.to/embed/tv/{tmdbId}/{season}/{episode}",
+          "enabled": true,
+          "priority": 28,
+          "isDefaultFallback": true
+        }
+      ]
+    }
+  ]
+}
