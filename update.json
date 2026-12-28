@@ -1,7 +1,7 @@
 {
   "versionCode": 2,
   "versionName": "2.5",
-  "apkUrl": "https://github.com/<AAPKA_USERNAME>/<AAPKA_REPO>/releases/download/v2.3/app-release.apk",
+  "apkUrl": "https://riyanux.github.io/nux-share/",
   "releaseNotes": "Multi-audio & native player update",
   "forceUpdate": false
 }
